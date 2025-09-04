@@ -1,14 +1,8 @@
----
 name: Execute tests and linting
-on:
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-  pull_request:
+on: push
 jobs:
   run_tests:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     strategy:
       matrix:
         python-version:
